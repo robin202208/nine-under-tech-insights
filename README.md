@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-09 — Open-Weight Speech Recognition Closed the Gap. The Hard Part Was Serving.](articles/2026-12-09-cohere-transcribe-2-open-weight-asr.md)
+
 - [2026-12-08 — 598,000 Words, Zero False Positives: What a Failed $715 Bounty Reveals About AI-Text Detection](articles/2026-12-08-pangram-bounty-false-positive-audit.md)
 
 - [2026-11-27 — 23 or 30 Tools: The Catalog Google Now Requires Every Agent to Trust](articles/2026-11-27-google-workspace-mcp-mandate-catalog.md)
@@ -280,6 +282,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-09 — Open-Weight Speech Recognition Closed the Gap. The Hard Part Was Serving.](articles/2026-12-09-cohere-transcribe-2-open-weight-asr.md)
 
 - [2026-12-08 — 598,000 Words, Zero False Positives: What a Failed $715 Bounty Reveals About AI-Text Detection](articles/2026-12-08-pangram-bounty-false-positive-audit.md)
 
