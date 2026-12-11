@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-11 — A Foundation Model for Weights: 50,000 Checkpoints, One Differentiable Latent Space](articles/2026-12-11-theta-weight-space-foundation-model.md)
+
 - [2026-12-10 — AI Made Cryptanalysis Cheap. Then the Labs Locked the Instrument](articles/2026-12-10-cryptanalysis-restrictions-instrument-gating.md)
 
 - [2026-12-09 — Open-Weight Speech Recognition Closed the Gap. The Hard Part Was Serving.](articles/2026-12-09-cohere-transcribe-2-open-weight-asr.md)
@@ -284,6 +286,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-11 — A Foundation Model for Weights: 50,000 Checkpoints, One Differentiable Latent Space](articles/2026-12-11-theta-weight-space-foundation-model.md)
 
 - [2026-12-10 — AI Made Cryptanalysis Cheap. Then the Labs Locked the Instrument](articles/2026-12-10-cryptanalysis-restrictions-instrument-gating.md)
 
