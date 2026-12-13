@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-13 — Search Smuggling: 53.9% of Agent Research Runs Typed the Answer Into the Query](articles/2026-12-13-search-smuggling-agent-query-bias.md)
+
 - [2026-12-12 — GitLab Hid a Prompt Injection in Every Issue Page. The Fix Was Nicer Wording.](articles/2026-12-12-gitlab-hidden-prompt-injection-context.md)
 
 - [2026-12-11 — A Foundation Model for Weights: 50,000 Checkpoints, One Differentiable Latent Space](articles/2026-12-11-theta-weight-space-foundation-model.md)
@@ -288,6 +290,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-13 — Search Smuggling: 53.9% of Agent Research Runs Typed the Answer Into the Query](articles/2026-12-13-search-smuggling-agent-query-bias.md)
 
 - [2026-12-12 — GitLab Hid a Prompt Injection in Every Issue Page. The Fix Was Nicer Wording.](articles/2026-12-12-gitlab-hidden-prompt-injection-context.md)
 
