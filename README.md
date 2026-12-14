@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-14 — Every 15 Days, the Internet's Worth of Tokens — and Almost None of It Is for You](articles/2026-12-14-llm-output-volume-15-days.md)
+
 - [2026-12-13 — Search Smuggling: 53.9% of Agent Research Runs Typed the Answer Into the Query](articles/2026-12-13-search-smuggling-agent-query-bias.md)
 
 - [2026-12-12 — GitLab Hid a Prompt Injection in Every Issue Page. The Fix Was Nicer Wording.](articles/2026-12-12-gitlab-hidden-prompt-injection-context.md)
@@ -290,6 +292,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-14 — Every 15 Days, the Internet's Worth of Tokens — and Almost None of It Is for You](articles/2026-12-14-llm-output-volume-15-days.md)
 
 - [2026-12-13 — Search Smuggling: 53.9% of Agent Research Runs Typed the Answer Into the Query](articles/2026-12-13-search-smuggling-agent-query-bias.md)
 
