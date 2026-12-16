@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-16 — Your Agent Loop Is a Control System: Nine Rules From 200 PRs a Day](articles/2026-12-16-loop-engineering-control-theory.md)
+
 - [2026-12-15 — 287 GB to Maintain a 25 MB Log: Antigravity CLI's Quadratic Write Bug](articles/2026-12-15-antigravity-task-log-write-amplification.md)
 
 - [2026-12-14 — Every 15 Days, the Internet's Worth of Tokens — and Almost None of It Is for You](articles/2026-12-14-llm-output-volume-15-days.md)
@@ -294,6 +296,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-16 — Your Agent Loop Is a Control System: Nine Rules From 200 PRs a Day](articles/2026-12-16-loop-engineering-control-theory.md)
 
 - [2026-12-15 — 287 GB to Maintain a 25 MB Log: Antigravity CLI's Quadratic Write Bug](articles/2026-12-15-antigravity-task-log-write-amplification.md)
 
