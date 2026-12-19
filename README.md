@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-19 — Rattle: Anthropic Verified a Rust-Like Compiler Down to the x86 Bytes — and Published Its Trusted Base](articles/2026-12-19-rattle-verified-compiler-trusted-base.md)
+
 - [2026-12-18 — No Chromium, One Process: OpenCode Replaced Electron With a Rust Renderer Built to Be Inspected](articles/2026-12-18-rune-rust-renderer-goodbye-electron.md)
 
 - [2026-12-17 — A Gigabyte of Agent Logs in 19 Minutes: LLM Compression Leaves the Lab](articles/2026-12-17-ilogs-llm-lossless-compression.md)
@@ -300,6 +302,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-19 — Rattle: Anthropic Verified a Rust-Like Compiler Down to the x86 Bytes — and Published Its Trusted Base](articles/2026-12-19-rattle-verified-compiler-trusted-base.md)
 
 - [2026-12-18 — No Chromium, One Process: OpenCode Replaced Electron With a Rust Renderer Built to Be Inspected](articles/2026-12-18-rune-rust-renderer-goodbye-electron.md)
 
