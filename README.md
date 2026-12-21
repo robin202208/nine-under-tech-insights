@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-21 — Who Gets Told Your Chat Changed: A Signed-Out Feed of Everyone's Gemini Titles](articles/2026-12-21-gemini-chat-title-watch-feed.md)
+
 - [2026-12-20 — MIT, Except for Anthropic: A License That Names Its Excluded Party](articles/2026-12-20-mitnc-license-excludes-anthropic.md)
 
 - [2026-12-19 — Rattle: Anthropic Verified a Rust-Like Compiler Down to the x86 Bytes — and Published Its Trusted Base](articles/2026-12-19-rattle-verified-compiler-trusted-base.md)
@@ -304,6 +306,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-21 — Who Gets Told Your Chat Changed: A Signed-Out Feed of Everyone's Gemini Titles](articles/2026-12-21-gemini-chat-title-watch-feed.md)
 
 - [2026-12-20 — MIT, Except for Anthropic: A License That Names Its Excluded Party](articles/2026-12-20-mitnc-license-excludes-anthropic.md)
 
