@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-23 — 1,736 Sessions, 842 MB, CC0: The Traces Open-Weight Labs Have Never Had](articles/2026-12-23-commontraces-public-agent-trace-corpus.md)
+
 - [2026-12-22 — The Leaderboard Recommended the Malware: 9,100 Agent Skills and One Dropper](articles/2026-12-22-leaderboardcoup-agent-skills-infostealer.md)
 
 - [2026-12-21 — Who Gets Told Your Chat Changed: A Signed-Out Feed of Everyone's Gemini Titles](articles/2026-12-21-gemini-chat-title-watch-feed.md)
@@ -308,6 +310,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-23 — 1,736 Sessions, 842 MB, CC0: The Traces Open-Weight Labs Have Never Had](articles/2026-12-23-commontraces-public-agent-trace-corpus.md)
 
 - [2026-12-22 — The Leaderboard Recommended the Malware: 9,100 Agent Skills and One Dropper](articles/2026-12-22-leaderboardcoup-agent-skills-infostealer.md)
 
