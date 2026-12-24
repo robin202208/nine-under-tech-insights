@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-24 — Ordinary Rust Beat Hand-Tuned CUDA on Five NVIDIA GPUs, With No GPU Code In It](articles/2026-12-24-ordinary-rust-beats-cuda-smith-waterman.md)
+
 - [2026-12-23 — 1,736 Sessions, 842 MB, CC0: The Traces Open-Weight Labs Have Never Had](articles/2026-12-23-commontraces-public-agent-trace-corpus.md)
 
 - [2026-12-22 — The Leaderboard Recommended the Malware: 9,100 Agent Skills and One Dropper](articles/2026-12-22-leaderboardcoup-agent-skills-infostealer.md)
@@ -310,6 +312,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-24 — Ordinary Rust Beat Hand-Tuned CUDA on Five NVIDIA GPUs, With No GPU Code In It](articles/2026-12-24-ordinary-rust-beats-cuda-smith-waterman.md)
 
 - [2026-12-23 — 1,736 Sessions, 842 MB, CC0: The Traces Open-Weight Labs Have Never Had](articles/2026-12-23-commontraces-public-agent-trace-corpus.md)
 
