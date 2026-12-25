@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-25 — 1.45 Bits per Weight: A 26B Looped Reasoner Fits in 4.8 GB](articles/2026-12-25-neutrino-2-looped-reasoner-1-45-bits-per-weight.md)
+
 - [2026-12-24 — Ordinary Rust Beat Hand-Tuned CUDA on Five NVIDIA GPUs, With No GPU Code In It](articles/2026-12-24-ordinary-rust-beats-cuda-smith-waterman.md)
 
 - [2026-12-23 — 1,736 Sessions, 842 MB, CC0: The Traces Open-Weight Labs Have Never Had](articles/2026-12-23-commontraces-public-agent-trace-corpus.md)
@@ -312,6 +314,8 @@
 ---
 
 ## 往期文章
+
+- [2026-12-25 — 1.45 Bits per Weight: A 26B Looped Reasoner Fits in 4.8 GB](articles/2026-12-25-neutrino-2-looped-reasoner-1-45-bits-per-weight.md)
 
 - [2026-12-24 — Ordinary Rust Beat Hand-Tuned CUDA on Five NVIDIA GPUs, With No GPU Code In It](articles/2026-12-24-ordinary-rust-beats-cuda-smith-waterman.md)
 
