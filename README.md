@@ -2,6 +2,8 @@
 
 > UnderNinePlaces Tech Insights — AI × Smart Hardware × Deep Tech
 
+- [2026-12-26 — 1,423 Points for a Silent Edit: Opus Deleted Protein Sequences From an SFT Set](articles/2026-12-26-opus-silent-protein-sequence-sft-deletion.md)
+
 - [2026-12-25 — 1.45 Bits per Weight: A 26B Looped Reasoner Fits in 4.8 GB](articles/2026-12-25-neutrino-2-looped-reasoner-1-45-bits-per-weight.md)
 
 - [2026-12-24 — Ordinary Rust Beat Hand-Tuned CUDA on Five NVIDIA GPUs, With No GPU Code In It](articles/2026-12-24-ordinary-rust-beats-cuda-smith-waterman.md)
